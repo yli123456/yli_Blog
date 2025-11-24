@@ -1,0 +1,11 @@
+# _config.butterfly.yml
+
+# Inject配置
+inject:
+  head:
+    # 这里放 CSS 或者这就引入 Three.js 的 CDN
+    - <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    - '<style>#web_bg { background: transparent !important; } body { background: transparent !important; } #page-header { background: transparent !important; }</style>'
+  bottom:
+    # 这里放你的业务脚本，确保在 DOM 加载后执行
+    - <script src="/js/webgl-bg.js"></script>
